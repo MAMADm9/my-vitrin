@@ -117,9 +117,11 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@80.174.120.16:52014?security=realit
 vless://9f850a66-14c6-408e-ad8e-5870aba52d9a@91.107.255.199:330?security=reality#planB_net
 vless://e9a26cdb-9557-4575-971b-49ce16f905ac@leviko-de8026.shopingggg.ir:443?security=reality#planB_net
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.92.58.25:52014?security=reality#planB_net
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.129.76.128:8443?security=reality#planB_net
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.106:52014?security=reality#planB_net
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.20:52014?security=reality#planB_net
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.164.175.70:52014?security=reality#planB_net
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.16:52014?security=reality#planB_net
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@68.67.199.34:52014?security=reality#planB_net
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.153.62.106:52014?security=reality#planB_net
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.164.175.70:52014?security=reality#planB_net
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.134:19999#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2006#planB_net
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-tr2190.shopingggg.ir:19999#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2008#planB_net
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.129.76.128:8443?security=reality#planB_net
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@168.222.66.18:19999#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2011#planB_net
+vmess://eyJhZGQiOiJ0dG5sLnN1YmxpbmtwbGFzLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjY1NDc3N2NjLWRiOGMtNDJhZS1hYzI4LTZmZTBiOTgwNTNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjM3NzAzIiwicHMiOiJUZWxlZ3JhbSDwn5GJ8J+PvCBAcGxhbkJfbmV0ICDigKIgMTIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJodHRwIiwidiI6IjIiLCJ2Y24iOiIifQ==#planB_net
