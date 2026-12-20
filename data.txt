@@ -14,16 +14,7 @@ vless://d4632a9f-8066-4bc8-ab8e-a63e90a84534@snapp.ir:80?path=%2F#TEST_HTM
 vless://54181d14-52af-4b53-9d6e-d0971279baed@snapp.ir:2086?path=%2F#TEST_HTM
 vmess://ewogICJhZGQiIDogIjE1NC40Ny4xOS4yMjUiLAogICJhaWQiIDogIjAiLAogICJhbHBuIiA6ICIiLAogICJmcCIgOiAiIiwKICAiaWQiIDogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsCiAgImluc2VjdXJlIiA6ICIwIiwKICAibmV0IiA6ICJ0Y3AiLAogICJwY3MiIDogIiIsCiAgInBvcnQiIDogIjE…#isor1n
 vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none#isor1n
-vless://6cf6d70c-c444-4f49-894e-9f33429238b6@141.0.187.4:11443?security=reality#planB_net
-vless://7c179faf-f0cb-4472-b5be-7682a23707b4@43.165.5.27:443?security=reality#planB_net
 vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4#planB_net
-vless://c297349a-02e0-435e-99e9-d6364cba6afd@leviko-tr0870.shopingggg.ir:8443?security=#planB_net
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206OEV6K1NWRlVoMkt0Ri9LdFNzZi9OSThMUHcxUjZ2QThqYlYxV2VzRVZjWT06eEFMUG5RNGxydGc0ZHlHR2hnUDllUmV5aTlCc1QxOFVqR1Fja2NnMVJrTT0@172.104.231.229:8443#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2005#planB_net
-vmess://eyJhZGQiOiJJc2lhaS0xLTEtLS0tLTEtLS0tLS0xLS0tLTEtMS0tMi0zLTItLS0tLS0yLS0tLS0tMi5rYWZzaC10b3Bha2luLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ0ZWxld2ViaW9uLmlyIiwiaWQiOiJhMDRlNTExNC02ODllLTQ2NjYtYTJlMC00YWUyZTQ5NDkzMmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvP1RlbGVncmFtLS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVUIiwicGNzIjoiIiwicG9ydCI6IjgwODAiLCJwcyI6IlRlbGVncmFtIPCfkYnwn4+8IEBwbGFuQl9uZXQgIOKAoiAwNiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=#planB_net
-vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?security=reality#planB_net
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@45.145.15.34:443?security=reality#planB_net
-vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?security=reality#planB_net
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@31.172.71.141:443?security=reality#planB_net
 vless://f1811eb4-f1c0-11f1-992d-bae97b3a6843@us1.transitbp2systems.com:443?security=reality#planB_net
 vless://04bceda2-98aa-4de4-bdf5-868773e552bb@151.145.192.109:443?security=reality#planB_net
 vless://8625c9ef-c3a2-4721-84a1-196a96304e39@mail51.hotservice.icu:443?security=reality#planB_net
@@ -124,3 +115,7 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.101:52014?security=reali
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.191.111.37:52014?security=reality#planB_net
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.208.186.7:52014?security=reality#planB_net
 vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiIvP1RlbGVncmFtLS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVUIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJUZWxlZ3JhbSDwn5GJ8J+PvCBAcGxhbkJfbmV0ICDigKIgMTAiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=#planB_net
+trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality#planB_net
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-tr2190.shopingggg.ir:19999#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2005#planB_net
+vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=#planB_net
+trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast1.kingmna.com:443?mode=auto#planB_net
