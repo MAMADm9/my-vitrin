@@ -121,10 +121,10 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@15.204.97.216:23576?security=reality#planB_net
 vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality#planB_net
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.2:19999#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2012#planB_net
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.190.54:52014?security=reality#planB_net
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#planB_net
-vless://c009221d-2569-4db8-9a19-1e62fd6f918c@157.228.66.66:443?security=reality#planB_net
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.86.135.39:52014?security=reality#planB_net
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.107.29:52014?security=reality#planB_net
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.2:19999#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2007#planB_net
 vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@82.24.154.37:443?security=reality#planB_net
+vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?path=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#planB_net
+vless://f3fc37d0-262c-4545-bfb6-89905405ed14@135.126.72.14:443?security=reality#planB_net
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.217:8080#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2009#planB_net
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.2:19999#Telegram%20%F0%9F%91%89%F0%9F%8F%BC%20%40planB_net%20%20%E2%80%A2%2010#planB_net
